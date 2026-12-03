@@ -135,6 +135,36 @@ uvicorn
 9. uvicorn main1:app --reload : 실행
 
 
+## AWS 실습
+[AWS 사이트 링크](https://aws.amazon.com/ko/free/?trk=78c55dff-53b9-4938-8ed3-d071891360dd&sc_channel=ps&ef_id=CjwKCAiAoL_YBhAnEiwADSU8EinrsMidJEoICi2GGmLmdqvqDCSedkCYLPc-s9VvJzkakkhKoFqY0xoC7UQQAvD_BwE:G:s&gads_camp=23846236499&gads_ag=196965551743&gads_ad=816173184465&gads_kw=aws&gads_matchtype=e&gads_network=g&gads_device=c&gads_geo=9196142&gad_campaignid=23846236499&gbraid=0AAAAADjHtp9aQ7HG6l3vFtwEiAlTHsCIO&gclid=CjwKCAiAoL_YBhAnEiwADSU8EinrsMidJEoICi2GGmLmdqvqDCSedkCYLPc-s9VvJzkakkhKoFqY0xoC7UQQAvD_BwE)
+
+### 회원가입
+Google Authenticator 앱 필요 (핸드폰)
+
+
+
+### VPC
+1. 보안 그룹으로 이동
+2. 보안 그룹 생성 버튼 클릭
+3. 보안 그룹 이름 : second-EC2-SG
+4. 설명 : Security group for EC2
+5. VPC : 기본값
+6. 보안 그룹 생성
+
+### EC2
+1. 검색에 EC2 -> EC2로 이동
+2. 인스턴스 클릭
+3. 인스턴스 생성 버튼 클릭
+4. 이름 : seconde-EC2
+5. 새 키 페어 생성 클릭
+   a. 키 페어 이름 : second-key-pair
+   b.키 페어 생성 버튼 클릭
+6. 기존 보안 그룹 선택
+   a. 일반 보안 그룹 : seconde-EC2-SG 선택
+7. 인스턴스 시작 버튼 클릭
+
+### 터미널 
+ssh -i "다운로드한거 이름" ec2-user@퍼블릭 IPv4 주소
 
 
 
