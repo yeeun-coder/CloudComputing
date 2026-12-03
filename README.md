@@ -171,7 +171,7 @@ Google Authenticator 앱 필요 (핸드폰)
 2. y -> yes
    - 만약 Permissions 0644 for 'second-key-pair.pem' are too open. 뜬다면
       a. chmod 400 second-key-pair.pem 입력
-'''
+```bash
    ,     #_
    ~\_  ####_        Amazon Linux 2023
   ~~  \_#####\
@@ -182,7 +182,7 @@ Google Authenticator 앱 필요 (핸드폰)
       ~~._.   _/
          _/ _/
        _/m/'
-'''   
+``` 
 이게 뜬다면 성공!
 
 
