@@ -164,8 +164,26 @@ Google Authenticator 앱 필요 (핸드폰)
 7. 인스턴스 시작 버튼 클릭
 
 ### 터미널 
-ssh -i "다운로드한거 이름" ec2-user@퍼블릭 IPv4 주소
-
+1. ssh -i "다운로드한거 이름" ec2-user@퍼블릭 IPv4 주소
+   - 만약 ssh: connect to host 3.80.50.208 port 22: Operation timed out 뜬다면
+      a. 보안 그룹에 인바운드 규칙이 있는지 확인
+      b. 없다면 규칙 생성 내 IP로
+2. y -> yes
+   - 만약 Permissions 0644 for 'second-key-pair.pem' are too open. 뜬다면
+      a. chmod 400 second-key-pair.pem 입력
+'''
+   ,     #_
+   ~\_  ####_        Amazon Linux 2023
+  ~~  \_#####\
+  ~~     \###|
+  ~~       \#/ ___   https://aws.amazon.com/linux/amazon-linux-2023
+   ~~       V~' '->
+    ~~~         /
+      ~~._.   _/
+         _/ _/
+       _/m/'
+'''   
+이게 뜬다면 성공!
 
 
 
