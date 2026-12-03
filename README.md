@@ -185,5 +185,34 @@ Google Authenticator 앱 필요 (핸드폰)
 ``` 
 이게 뜬다면 성공!
 
+### 인바운드 규칙 (pdf 8번)
+1. VPC -> 보안그룹
+2. 보안 그룹 생성 버튼 클릭
+3. 보안 그룹 이름 : second-RDS-SG
+4. 설명 : SG for second RDS
+5. 인바운드 규칙에 규칙 추가
+6. 소스 : second-EC2-SG
+7. 보안그룹 생성
+8. 검색 : Aurora and RDS
+9. 데이터베이스 생성 -> 전체
+마이sql
+전체 일일이 선택
+가용성내구성 : 다니엘 인스턴스
+DB 인스턴스 식별자 : second-rds
+걍 어드민 해도됨
+자격 증명 관리 : 자체 관리
+마스터 암호 : 너가 지정
+연결 세션
+기존 VPC 보안 그룹 : default 삭제 -> second-RDS-SG
+데이터베이스 생성
+
+### 터미널 $ 이거 그대로
+1. sudo dnf install -y mariadb105
+
+
+
+
+
+
 
 
