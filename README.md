@@ -155,7 +155,7 @@ Google Authenticator 앱 필요 (핸드폰)
 1. 검색에 EC2 -> EC2로 이동
 2. 인스턴스 클릭
 3. 인스턴스 생성 버튼 클릭
-4. 이름 : seconde-EC2
+4. 이름 : second-EC2
 5. 새 키 페어 생성 클릭
    a. 키 페어 이름 : second-key-pair
    b.키 페어 생성 버튼 클릭
